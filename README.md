@@ -19,15 +19,15 @@ LLM orchestration service that measures how often brands show up in AI search (C
 ## Archtop Fiber RAG Chatbot
 
 Internal retrieval-augmented generation chatbot built with a team where we built the chunking and a scheduled re-ingestion job that keeps the vector database in sync with source changes, plus tests that keep the model's answers in scope. *Case study coming soon; source repo is private.*
-<!--
+
 ## Featured Projects
 
-- Agentic testing framework
-- GoBlume Website
-- GoBlume Writeup
-- Archtop Fiber RAG Chatbot
-- Compiler in Java
--->
+- [GoBlume Website](https://goblume.ai/)
+- [Compiler in Java](https://github.com/PedroGuitian/CompilersSemesterProject)
+<!-- - Agentic testing framework -->
+<!-- - GoBlume Writeup -->
+<!-- - Archtop Fiber RAG Chatbot -->
+
 ## Connect
 
 - [Portfolio](https://pedroguitian.com)
