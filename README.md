@@ -1,6 +1,6 @@
 ## Hi I'm Pedro Guitian!
 
-I am a Software Engineer focused on AI Engineering and Test Automation
+I am a Software Engineer focused on AI Engineering and AI Evaluation & Reliability
 
 I have previously worked at **IBM** as a Backend Developer Intern (received a full-time return offer) and at **Travelers** as a Software Engineer Intern (received return offer)
  
